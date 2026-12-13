@@ -1,4 +1,5 @@
-rpluginManagement {
+
+pluginManagement {
     repositories {
         google()
         mavenCentral()
